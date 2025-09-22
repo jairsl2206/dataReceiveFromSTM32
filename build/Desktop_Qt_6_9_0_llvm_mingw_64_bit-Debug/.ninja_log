@@ -1,0 +1,14 @@
+# ninja log v6
+129	1699	7802084479931260	CMakeFiles/ConsolePortsTest.dir/main.cpp.obj	7d3615f998e17269
+30	129	7802084478939562	ConsolePortsTest_autogen/timestamp	d83a52f8f19c9b4b
+30	129	7802084478939562	ConsolePortsTest_autogen/mocs_compilation.cpp	d83a52f8f19c9b4b
+1699	1776	7802084495632301	ConsolePortsTest.exe	47753b63154fb700
+30	129	7802084478939562	C:/Users/Jair S/Documents/ConsolePortsTest/build/Desktop_Qt_6_9_0_llvm_mingw_64_bit-Debug/ConsolePortsTest_autogen/timestamp	d83a52f8f19c9b4b
+30	129	7802084478939562	C:/Users/Jair S/Documents/ConsolePortsTest/build/Desktop_Qt_6_9_0_llvm_mingw_64_bit-Debug/ConsolePortsTest_autogen/mocs_compilation.cpp	d83a52f8f19c9b4b
+235	277	7801951347421968	CMakeFiles/ConsolePortsTest.dir/ConsolePortsTest_autogen/mocs_compilation.cpp.obj	e15ceaf7e9f83427
+33	127	7802084791826072	ConsolePortsTest_autogen/timestamp	d83a52f8f19c9b4b
+33	127	7802084791826072	ConsolePortsTest_autogen/mocs_compilation.cpp	d83a52f8f19c9b4b
+33	127	7802084791826072	C:/Users/Jair S/Documents/ConsolePortsTest/build/Desktop_Qt_6_9_0_llvm_mingw_64_bit-Debug/ConsolePortsTest_autogen/timestamp	d83a52f8f19c9b4b
+33	127	7802084791826072	C:/Users/Jair S/Documents/ConsolePortsTest/build/Desktop_Qt_6_9_0_llvm_mingw_64_bit-Debug/ConsolePortsTest_autogen/mocs_compilation.cpp	d83a52f8f19c9b4b
+127	1750	7802084792766345	CMakeFiles/ConsolePortsTest.dir/main.cpp.obj	7d3615f998e17269
+1750	1831	7802084808994674	ConsolePortsTest.exe	47753b63154fb700
